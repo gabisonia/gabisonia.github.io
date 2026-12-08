@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 346" width="480" height="346" role="img" aria-labelledby="title desc">
+  <title id="title">Reserving A10 and reading the seat map</title>
+  <desc id="desc">A reservation command goes to the write model, which saves the booking and its event together. A background worker uses the event to update the seat map. A separate query reads the saved map through the read model.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#35493b"/>
+    </marker>
+  </defs>
+  <g stroke="#35493b" stroke-width="1.5">
+    <rect x="8" y="68" width="214" height="58" rx="4" fill="#f7e1cb"/>
+    <rect x="258" y="68" width="214" height="58" rx="4" fill="#e1ead9"/>
+    <rect x="8" y="161" width="214" height="60" rx="4" fill="#fff9e9"/>
+    <rect x="258" y="161" width="214" height="60" rx="4" fill="#fff9e9"/>
+    <rect x="139" y="275" width="202" height="60" rx="4" fill="#eee8d7"/>
+  </g>
+  <g fill="none" stroke="#35493b" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M115 41V64"/>
+    <path d="M365 41V64"/>
+    <path d="M115 127V157"/>
+    <path d="M365 127V157"/>
+    <path d="M115 222V305H135"/>
+    <path d="M342 305H365V225"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" fill="#29352d">
+    <g font-size="19" font-weight="bold">
+      <text x="115" y="31">Reserve A10</text>
+      <text x="365" y="31">Show the seat map</text>
+      <text x="115" y="92">Write model</text>
+      <text x="365" y="92">Read model</text>
+      <text x="115" y="187">Booking database</text>
+      <text x="365" y="187">Read database</text>
+      <text x="240" y="300">Background worker</text>
+    </g>
+    <g font-size="16">
+      <text x="115" y="115">Check and reserve</text>
+      <text x="365" y="115">Look up the seat map</text>
+      <text x="115" y="209">Booking + event</text>
+      <text x="365" y="209">Saved seat map</text>
+      <text x="240" y="323">Apply the event</text>
+      <text x="60" y="254">SeatReserved</text>
+      <text x="417" y="254">Update A10</text>
+    </g>
+  </g>
+</svg>
